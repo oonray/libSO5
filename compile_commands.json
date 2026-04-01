@@ -1,0 +1,204 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-std=gnu23",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy",
+      "src/main.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/main.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-std=gnu23",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy",
+      "src/so5.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/so5.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-std=gnu23",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy",
+      "src/so5_handlers.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/so5_handlers.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-std=gnu23",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy",
+      "inc/mongoose/mongoose.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/inc/mongoose/mongoose.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy"
+  },
+  {
+    "arguments": [
+      "/usr/bin/x86_64-w64-mingw32-gcc",
+      "-c",
+      "-DMG_ENABLE_WINSOCK",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy.exe.exe",
+      "src/main.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/main.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy.exe.exe"
+  },
+  {
+    "arguments": [
+      "/usr/bin/x86_64-w64-mingw32-gcc",
+      "-c",
+      "-DMG_ENABLE_WINSOCK",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy.exe.exe",
+      "inc/mongoose/mongoose.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/inc/mongoose/mongoose.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy.exe.exe"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-o",
+      "build/bin/proxy.o",
+      "src/main.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/main.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-o",
+      "build/bin/proxy.o",
+      "inc/mongoose/mongoose.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/inc/mongoose/mongoose.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/x86_64-w64-mingw32-gcc",
+      "-c",
+      "-Iinc",
+      "-Isrc",
+      "-Wall",
+      "-g",
+      "-O0",
+      "-DDEBUG",
+      "-o",
+      "build/bin/proxy.exe",
+      "src/main.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/main.c",
+    "output": "/home/oonray/git/libSO5/build/bin/proxy.exe"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Isrc",
+      "-Iinc",
+      "-Iinc/mongoose",
+      "-Wall",
+      "-O3",
+      "--static",
+      "-DMG_TLS=MG_TLS_OPENSSL",
+      "-Iinc",
+      "-c",
+      "-o",
+      "proxy",
+      "src/main.c"
+    ],
+    "directory": "/home/oonray/git/libSO5",
+    "file": "/home/oonray/git/libSO5/src/main.c",
+    "output": "/home/oonray/git/libSO5/proxy"
+  }
+]
